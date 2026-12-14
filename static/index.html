@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2f6f8">
+<title>Handbook Desk | School handbook Q&A</title>
+<link rel="icon" href="/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="top-inner"><div class="brand"><img src="/static/mark.svg" width="41" height="41" alt=""><div>Handbook<span> Desk</span><small>SCHOOL HANDBOOK Q&A</small></div></div><span class="tag"><i></i> Fictional demo</span></div></header>
+<main>
+  <section class="hero" aria-labelledby="headline">
+    <div class="eyebrow"><span></span> SCHOOL POLICY LOOKUP</div>
+    <h1 id="headline">Ask the handbook.<br><em>See the source.</em></h1>
+    <p>Find uniform, fee and leave rules in the sample school handbook. Check the original wording on the cited page.</p>
+    <svg class="hero-art" viewBox="0 0 370 258" aria-hidden="true">
+      <circle cx="230" cy="126" r="104"/><circle cx="230" cy="126" r="79"/><circle cx="230" cy="126" r="53"/><path d="M64 126H365M230 13v229"/>
+      <g class="paper-back" transform="rotate(13 241 120)"><rect x="189" y="63" width="100" height="130" rx="9"/><path d="M209 95h60M209 108h48M209 121h53"/></g>
+      <g class="paper" transform="rotate(-13 206 119)"><rect x="151" y="46" width="108" height="141" rx="10"/><rect x="169" y="69" width="23" height="25" rx="4"/><path d="M170 114h69m-69 13h51m-51 13h58m-58 13h39"/></g>
+      <g class="source-art"><rect x="223" y="142" width="116" height="35" rx="17.5"/><path d="M241 158l4 4 7-8"/><text x="263" y="164">PAGE 03</text></g>
+      <circle class="dot" cx="115" cy="73" r="4"/><circle class="dot" cx="295" cy="209" r="4"/>
+    </svg>
+  </section>
+  <div class="workspace">
+    <aside class="panel document" aria-labelledby="document-title">
+      <div class="kicker"><span>01</span> SOURCE DOCUMENT</div>
+      <h2 id="document-title">Your document</h2>
+      <div class="doc-card"><div class="doc-icon" aria-hidden="true">PDF</div><div><strong id="file-name">Sample School Handbook.pdf</strong><p id="file-meta">Loading sample…</p></div></div>
+      <a class="open-pdf" id="open-pdf" href="/sample.pdf" target="_blank" rel="noopener">Open PDF <span aria-hidden="true">↗</span></a>
+      <div class="line"></div>
+      <button class="secondary" id="upload" type="button" disabled><span aria-hidden="true">↑</span> Upload a PDF</button>
+      <input id="file-picker" type="file" accept="application/pdf,.pdf" hidden>
+      <button class="text-button" type="button" id="reset" hidden>Back to sample</button>
+      <p class="hint" id="upload-hint">Text PDFs up to 8 MB and 60 pages. Scanned pages need OCR first.</p>
+      <p class="error" id="upload-error" role="alert" hidden></p>
+    </aside>
+    <section class="panel question" aria-labelledby="question-title">
+      <div class="kicker"><span>02</span> DOCUMENT Q&amp;A</div>
+      <h2 id="question-title">What do you want to know?</h2>
+      <form id="question-form">
+        <label class="sr-only" for="query">Question for this PDF</label>
+        <div class="query-row"><textarea id="query" rows="1" placeholder="Ask a question about this PDF…" required minlength="2" maxlength="400"></textarea><button class="primary" id="ask" type="submit" disabled>Ask <span aria-hidden="true">↗</span></button></div>
+        <label class="mode" id="mode-wrap" hidden><input type="checkbox" id="generate"> Summarize with local AI</label>
+      </form>
+      <div class="examples" id="examples"><span>TRY ASKING</span><button type="button" class="example">What is the regular uniform?</button><button type="button" class="example">When are term fees due?</button><button type="button" class="example">How do I request planned leave?</button></div>
+      <div class="result" id="result" aria-live="polite" aria-atomic="true">
+        <div class="empty"><div class="empty-icon" aria-hidden="true">⌕</div><div><strong>Your answer will appear here</strong><p>Ask about the handbook to see an answer and its page citation.</p></div></div>
+      </div>
+    </section>
+  </div>
+  <footer><span>HANDBOOK DESK</span><p>Sample rules are fictional. Upload only non-sensitive PDFs.</p></footer>
+</main>
+</body>
+</html>
