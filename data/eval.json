@@ -1,0 +1,19 @@
+[
+  {"question":"What time does the school gate open?","page":1,"contains":"8:15 a.m."},
+  {"question":"What ID is needed for early pickup?","page":1,"contains":"photo ID"},
+  {"question":"When can I collect lost property?","page":1,"contains":"Friday"},
+  {"question":"What is the regular uniform?","page":2,"contains":"white shirt"},
+  {"question":"What shoes should students wear on PE days?","page":2,"contains":"non-marking shoes"},
+  {"question":"When are term fees due?","page":3,"contains":"10th of the first month"},
+  {"question":"Can I pay fees by UPI?","page":3,"contains":"Pay by UPI"},
+  {"question":"How do I download a fee receipt?","page":3,"contains":"select the paid invoice"},
+  {"question":"How do I report sick leave?","page":4,"contains":"9:00 a.m."},
+  {"question":"How do I request planned leave?","page":4,"contains":"at least three school days"},
+  {"question":"When is a medical certificate required?","page":4,"contains":"three consecutive school days"},
+  {"question":"How do I request a parent-teacher appointment?","page":5,"contains":"two working days"},
+  {"question":"What's today's lunch menu?","page":null},
+  {"question":"Is there a scholarship for siblings?","page":null},
+  {"question":"How much does the school bus cost per month?","page":null},
+  {"question":"Which vendor sells the uniform online?","page":null},
+  {"question":"Is there a penalty for late term fees?","page":null}
+]
