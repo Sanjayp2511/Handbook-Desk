@@ -1,0 +1,22 @@
+OK    What time does the school gate open?  [expected: 1, cited: [1]]
+OK    What ID is needed for early pickup?  [expected: 1, cited: [1]]
+OK    When can I collect lost property?  [expected: 1, cited: [1]]
+OK    What is the regular uniform?  [expected: 2, cited: [2]]
+OK    What shoes should students wear on PE days?  [expected: 2, cited: [2]]
+OK    When are term fees due?  [expected: 3, cited: [3]]
+OK    Can I pay fees by UPI?  [expected: 3, cited: [3]]
+OK    How do I download a fee receipt?  [expected: 3, cited: [3]]
+OK    How do I report sick leave?  [expected: 4, cited: [4]]
+OK    How do I request planned leave?  [expected: 4, cited: [4]]
+OK    When is a medical certificate required?  [expected: 4, cited: [4]]
+OK    How do I request a parent-teacher appointment?  [expected: 5, cited: [5]]
+OK    What's today's lunch menu?  [expected: None, cited: []]
+OK    Is there a scholarship for siblings?  [expected: None, cited: []]
+OK    How much does the school bus cost per month?  [expected: None, cited: []]
+OK    Which vendor sells the uniform online?  [expected: None, cited: []]
+MISS  Is there a penalty for late term fees?  [expected: None, cited: [3]]
+Raw retrieval page Hit@1: 12/12
+Raw retrieval page Hit@3: 12/12
+Expected phrase + correct first page: 12/12
+Abstention on unsupported questions: 4/5
+Median local extractive inference (no HTTP/UI): 0.011 ms
